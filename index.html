@@ -284,6 +284,21 @@ footer a{color:#fff}
 footer button{font:inherit;color:#fff;background:transparent;border:1px solid #ffffff66;border-radius:20px;min-height:44px;padding:4px 14px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.st,.chant .ln,.tbar i,.pmeter i{transition:none}.st{transform:none}.ball{animation:none}.hl{animation:none;outline:3px solid var(--tur)}}
 
+/* exam switcher + DLW 102/103 additions */
+.exams{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 6px}
+.exams>span{font-weight:800;color:var(--mut)}
+.exams a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:4px 14px;border:1px solid var(--line);border-radius:22px;background:var(--card);color:var(--ink);text-decoration:none;font-size:.92rem}
+.exams a b{color:var(--mar)}
+.exams a[aria-current="page"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.exams a[aria-current="page"] b{color:#fff}
+.flow{list-style:none;padding:0;margin:0}
+.tool textarea{width:100%;font:inherit;font-size:1.05rem;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);resize:vertical;line-height:1.7}
+.tkline{margin:-2px 0 10px;letter-spacing:.02em}
+.pair-ex p{margin:6px 0}
+#eout ul{margin:6px 0 0;padding-left:20px}
+#eout small{color:var(--mut)}
+.toc>a{flex-shrink:0}
+
 </style>
 </head>
 <body>
@@ -348,6 +363,7 @@ footer button{font:inherit;color:#fff;background:transparent;border:1px solid #f
 <div>
 <h1 tabindex="-1">அரை நாளில் 85+</h1>
 <p class="lead">DLW 101 · தமிழ் இலக்கணமும் இலக்கிய வகைகளும். எதைப் படிப்பது என்று யோசிக்க வேண்டாம்: கீழே உள்ள ஒரே பொத்தானைப் பின்பற்றுங்கள். ஒரு நேரத்தில் ஒரு படி மட்டும்.</p>
+<!--EX--><nav class="exams" aria-label="மூன்று தேர்வுகள்"><span>தேர்வு:</span><a href="#home" aria-current="page"><b>DLW 101</b> இலக்கணம்</a><a href="dlw102/"><b>DLW 102</b> திரையிசை வரலாறு</a><a href="dlw103/"><b>DLW 103</b> பாடல் நுணுக்கம்</a></nav><!--/EX-->
 <div class="next" aria-labelledby="nTitle">
 <div class="lbl" id="nLbl"></div>
 <h2 id="nTitle"></h2>
@@ -1124,6 +1140,7 @@ footer button{font:inherit;color:#fff;background:transparent;border:1px solid #f
 
 <footer class="band"><div class="wrap">
 <p>மூலம்: “தமிழ் இலக்கணமும் இலக்கிய வகைகளும்” (தமிழ்த் திரைப்பாக்கூடம், 2026 பதிப்பு) மற்றும் DLW 101 டிசம்பர் 2025 வினாத்தாள். விளக்கங்கள் சுருக்கமாக மீண்டும் எழுதப்பட்டவை; இக்காலக் கவிஞர்களின் முழுக் கவிதைகளைப் பாடநூலில் படியுங்கள். உங்கள் முன்னேற்றம் இந்த உலாவியில் மட்டுமே சேமிக்கப்படுகிறது.</p>
+<!--EX--><nav class="exams" aria-label="மூன்று தேர்வுகள்"><span>தேர்வு:</span><a href="#home" aria-current="page"><b>DLW 101</b> இலக்கணம்</a><a href="dlw102/"><b>DLW 102</b> திரையிசை வரலாறு</a><a href="dlw103/"><b>DLW 103</b> பாடல் நுணுக்கம்</a></nav><!--/EX-->
 <div class="row"><button id="resetBtn">முன்னேற்றத்தை அழித்து புதிதாகத் தொடங்கு</button></div>
 </div></footer>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
